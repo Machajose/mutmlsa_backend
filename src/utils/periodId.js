@@ -8,7 +8,9 @@ const WEEK_REF = new Date("2026-01-05T00:00:00+03:00").getTime(); // a Monday
 
 // Set to a string (e.g. "manual-1") to force everyone onto one quiz/sprint
 // round regardless of the date. Leave null for normal rotation.
-const MANUAL_OVERRIDE = null;
+// HOLIDAY PAUSE: freezes games on this period until the new semester (4 Jan 2027).
+// On 4 Jan set this back to null.
+const MANUAL_OVERRIDE = "period-178";
 
 // Quiz and Speed Round: a new round every `periodDays` days.
 export function getCurrentPeriodId(periodDays = 2) {
